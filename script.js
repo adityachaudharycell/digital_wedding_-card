@@ -1,6 +1,6 @@
 /* ---- Edit these three lines ---- */
 var PHOTOS_URL = '';     /* Google Photos shared album link, e.g. https://photos.app.goo.gl/... */
-var INSTAGRAM_URL = 'https://www.instagram.com/adityachaudhary.999?dlrf=azhzaGl1Z3puOWtr';  
+var INSTAGRAM_URL = 'https://www.instagram.com/adityachaudhary.999';  
 var MADE_BY = 'Aditya Chaudhary';        /* name or studio, e.g. 'Designed by Rahul Verma' */
 /* -------------------------------- */
 document.documentElement.classList.add('js');
