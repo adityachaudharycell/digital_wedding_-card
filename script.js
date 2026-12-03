@@ -1,5 +1,5 @@
 /* ---- Edit these three lines ---- */
-var PHOTOS_URL = '';     /* Google Photos shared album link, e.g. https://photos.app.goo.gl/... */
+var PHOTOS_URL = 'https://photos.app.goo.gl/xQqS99ogtYFGahFY6';     /* Google Photos shared album link, e.g. https://photos.app.goo.gl/... */
 var INSTAGRAM_URL = 'https://www.instagram.com/adityachaudhary.999';  
 var MADE_BY = 'Aditya Chaudhary';        /* name or studio, e.g. 'Designed by Rahul Verma' */
 /* -------------------------------- */
