@@ -28,6 +28,13 @@ document.documentElement.classList.add('js');
     e.stopPropagation(); document.getElementById('more').scrollIntoView({ behavior: 'smooth' });
   });
 
+   /* guest name from the link: ...?to=Sharma%20Family */
+  var guest = (new URLSearchParams(location.search).get('to') || '').trim().slice(0, 60);
+  if (guest) ['guestCover', 'guestInv'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.textContent = 'Dear ' + guest; el.hidden = false; }
+  });
+
   var st = document.getElementById('stage');
   st.style.setProperty('--leaves', uri(leaves));
   st.style.setProperty('--flora', uri(flora));
