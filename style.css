@@ -212,3 +212,7 @@ body {
 .btn:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
 .btn.off { background: transparent; color: var(--plum); border: 1px dashed var(--orange-soft); opacity: .75; pointer-events: none; }
 .blk[hidden] { display: none; }
+
+
+.guest { font-style: italic; font-weight: 700; font-size: 4.4cqw; color: var(--orange); line-height: 1.25; max-width: 100%; overflow-wrap: anywhere; }
+.cover .guest { font-size: 5.4cqw; color: var(--plum); }
