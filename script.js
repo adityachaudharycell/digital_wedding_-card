@@ -28,11 +28,13 @@ document.documentElement.classList.add('js');
     e.stopPropagation(); document.getElementById('more').scrollIntoView({ behavior: 'smooth' });
   });
 
-   /* guest name from the link: ...?to=Sharma%20Family */
+    /* guest name from the link: ...?to=Sharma%20Family */
   var guest = (new URLSearchParams(location.search).get('to') || '').trim().slice(0, 60);
+  var withMap = { family: ' with Family', spouse: ' with Spouse' };
+  var withTxt = withMap[(new URLSearchParams(location.search).get('with') || '').toLowerCase()] || '';
   if (guest) ['guestCover', 'guestInv'].forEach(function (id) {
     var el = document.getElementById(id);
-    if (el) { el.textContent = 'Dear ' + guest; el.hidden = false; }
+    if (el) { el.textContent = 'Dear ' + guest + withTxt; el.hidden = false; }
   });
 
   var st = document.getElementById('stage');
